@@ -43,13 +43,22 @@ Produces wireframes in conversation with an iterative revision loop. No code gen
 
 ## Installation
 
-Install from the plugin's GitHub repository:
+### Claude CoWork (Desktop App)
+
+1. Open **Claude CoWork** and click the **+** button next to the prompt box
+2. Select **Plugins**, then **Add plugin**
+3. Choose **Add marketplace from GitHub**
+4. Enter: `ccdsky/information-product-skills`
+5. Click **Sync**, then install the **information-product** plugin
+
+### Claude Code (CLI)
 
 ```bash
-claude plugin add ccdsky/information-product-skills
+claude plugin marketplace add ccdsky/information-product-skills
+claude plugin install information-product@information-product-skills
 ```
 
-Or clone and install locally:
+### Local Development
 
 ```bash
 git clone https://github.com/ccdsky/information-product-skills.git
