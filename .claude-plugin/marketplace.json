@@ -1,0 +1,14 @@
+{
+  "name": "information-product-skills",
+  "owner": {
+    "name": "Chris Cappelli"
+  },
+  "plugins": [
+    {
+      "name": "information-product",
+      "source": ".",
+      "description": "Design effective dashboards, reports, executive scorecards, and reporting objects. Decision-first discovery interview + Mayer's CTML quality filter + ASCII wireframing.",
+      "version": "1.0.0"
+    }
+  ]
+}
