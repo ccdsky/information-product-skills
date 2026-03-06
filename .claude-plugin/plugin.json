@@ -1,0 +1,16 @@
+{
+  "name": "information-product",
+  "version": "1.0.0",
+  "description": "Design effective dashboards, reports, executive scorecards, and reporting objects. Guides a decision-first discovery interview before any design work begins, applies Mayer's cognitive load principles as a quality filter, and integrates with the ascii-mockup skill for wireframing.",
+  "author": {
+    "name": "Chris Cappelli",
+    "url": "https://github.com/ccappelli"
+  },
+  "repository": "https://github.com/ccappelli/information-product-skills",
+  "license": "MIT",
+  "keywords": [
+    "dashboard", "report", "scorecard", "KPI", "data visualization",
+    "information design", "decision support", "metrics", "wireframe", "CTML"
+  ],
+  "skills": "./skills/"
+}
