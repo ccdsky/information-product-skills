@@ -46,13 +46,13 @@ Produces wireframes in conversation with an iterative revision loop. No code gen
 Install from the plugin's GitHub repository:
 
 ```bash
-claude plugin add ccappelli/information-product-skills
+claude plugin add ccdsky/information-product-skills
 ```
 
 Or clone and install locally:
 
 ```bash
-git clone https://github.com/ccappelli/information-product-skills.git
+git clone https://github.com/ccdsky/information-product-skills.git
 claude --plugin-dir ./information-product-skills
 ```
 
