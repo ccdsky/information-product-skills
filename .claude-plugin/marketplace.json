@@ -1,14 +1,18 @@
 {
   "name": "information-product-skills",
+  "description": "Design dashboards, reports, and scorecards that people actually use. Decision-first design with Mayer's CTML quality filter.",
   "owner": {
     "name": "Chris Cappelli"
   },
   "plugins": [
     {
       "name": "information-product",
-      "source": ".",
+      "source": "./",
       "description": "Design effective dashboards, reports, executive scorecards, and reporting objects. Decision-first discovery interview + Mayer's CTML quality filter + ASCII wireframing.",
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "homepage": "https://github.com/ccdsky/information-product-skills",
+      "repository": "https://github.com/ccdsky/information-product-skills",
+      "license": "MIT"
     }
   ]
 }
